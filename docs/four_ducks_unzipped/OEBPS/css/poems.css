@@ -1,0 +1,35 @@
+body {
+  background-color: #f4f6f8;
+  color: #1f2933;
+  font-family: "Georgia", serif;
+  font-size: 16px;
+}
+
+.poem-box {
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 5px;
+  box-shadow: 5px 5px #d9e2ec;
+}
+
+.poem-title {
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.poem-author {
+  font-style: italic;
+  font-size: 18px;
+}
+
+.poem-dates {
+  font-size: 14px;
+}
+
+.stanza {
+  font-size: 18px;
+}
+
+.poem-line {
+  font-size: 18px;
+}

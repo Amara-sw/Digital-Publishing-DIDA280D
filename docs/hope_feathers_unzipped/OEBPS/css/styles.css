@@ -1,0 +1,64 @@
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Arial.ttf");
+}
+@font-face {
+	font-family: "Bodoni 72";
+	font-style: normal;
+	font-weight: bold;
+	src: url("../font/BodoniSvtyTwoITCTT-Bold.ttf");
+}
+@font-face {
+	font-family: "Bodoni 72";
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/BodoniSvtyTwoITCTT-Book.ttf");
+}
+.Base {
+font-family:Arial, sans-serif;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+hyphens:none;
+}
+
+.Heading_1 {
+font-weight:bold;
+font-size:1.666667em;
+}
+
+.Heading_2 {
+font-weight:bold;
+font-size:1.166667em;
+}
+
+.Body {
+font-size:1.0em;
+}
+
+.p3 {
+margin-top:1em;
+}
+
+.p1 {
+margin-top:1em;
+}
+
+.p2 {
+margin-top:1em;
+}
+
+.span1 {
+font-family:"Bodoni 72", sans-serif;
+}
+
+.span3 {
+font-family:"Bodoni 72", sans-serif;
+}
+
+.span2 {
+font-family:"Bodoni 72", sans-serif;
+}
+

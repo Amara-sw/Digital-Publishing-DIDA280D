@@ -1,12 +1,9 @@
-:root {
-    scrollbar-gutter: auto !important;
-    overflow-x: overflow !important;
-}
-
 .col-8 a, .col a {
     background-color: #0d6efd !important;
-    color: #fff !important;
+    color: #ffffff !important;
     display: inline-block !important;
+    padding: 8px 16px;
+    border-radius: 5px;
 }
 
 .col-8 a:hover, .col a:hover {
@@ -17,6 +14,7 @@
     background-color: grey;
     color: white;
 }
+
 body {
   background-color: #ffffff;
   color: #000000;
@@ -41,4 +39,17 @@ nav {
 .footer {
   background-color: #f2f2f2;
   border-top: 2px solid #000000;
+}
+
+.poem-sheet {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 24px;
+  border: 1px solid #d9d9d9;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.poem-column {
+  padding: 12px;
 }

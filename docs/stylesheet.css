@@ -1,5 +1,5 @@
 body {
-    background-color: #845600;
+    background-color: #c17d00;
 }
 
 .opaqueContainer {
@@ -7,6 +7,27 @@ body {
    padding: 80px;
    margin: 100px;
    border: 1px solid #000;
+}
+.nav-box {
+    border: 1px solid #000000;
+    padding: 12px;
+    margin: 20px;
+}
+
+.nav-box a {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 8px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.nav-box a:hover,
+.nav-box a.active {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 1px 2px #ffffff;
 }
 h1 {
     color: black;
