@@ -3,72 +3,84 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Home - Poetry Collection</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-    <link href="bootCSS.css" rel="stylesheet">
+    <title>Home - What Remains in Sight</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
   </head>
   <body>
-     <div class="container">
+    <div class="container">
 
-        <nav class="nav align-items-center justify-content-end p-5">
-          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-          <a class="nav-link" href="story1.xhtml">Poem One</a>
-          <a class="nav-link" href="poemTwo.html">Poem Two</a>
-          <a class="nav-link" href="poemThree.html">Poem Three</a>
-          <a class="nav-link" href="about.html">About</a>
-        </nav>
+      
+      <nav class="nav align-items-center justify-content-end p-5">
+        <a class="nav-link active rounded px-3 py-2" href="index.html">Home</a>
+        <a class="nav-link rounded px-3 py-2" href="collection.html">Collection</a>
+        <a class="nav-link rounded px-3 py-2" href="about.html">About</a>
+        <a class="nav-link rounded px-3 py-2" href="citations.html">Citations</a>
+      </nav>
 
-        <div class="row p-5 splash">
-              <div class="col-4">
-                  <img src="rectangle.png" width="300px" alt="Collection cover image">
-              </div>
-              <div class="col-8">
-                  <h1>My Poetry Collection Name</h1>
-                  <h2>Authored by Amara B.I Sawadogo</h2>
-                  <p>A collection of poems exploring voice, reflection, and personal stories.</p>
-                  <a class="nav-link" href="about.html">About</a>
-              </div>
-        </div>
-
+      <div class="poem-sheet p-5 mb-4">
         <div class="row p-5">
-          <div class="col">
-            <h2>Read The Poems</h2>
+          <div class="col-4 text-center">
+            <img src="images/po2.svg" alt="Stack of books emblem for What Remains in Sight" class="img-fluid">
+          </div>
+          <div class="col-8">
+            <h1>What Remains in Sight</h1>
+            <h2>Curated by Amara B.I Sawadogo</h2>
+            <p class="mb-4">Short poems and pieces about everyday things that stick in your head after you read them.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="collection.html">Go to Collection</a>
           </div>
         </div>
 
         <div class="row p-5">
-              <div class="col text-center">
-                  <img src="rectangle.png" width="150px" alt="Image for first poem">
-                  <h3>First Poem Title</h3>
-                  <p>By Author Name — A brief description of the first poem.</p>
-                  <a class="nav-link" href="poemOne.html">Read Poem One</a>
-              </div>
-        
-              <div class="col text-center">
-                  <img src="rectangle.png" width="150px" alt="Image for second poem">
-                  <h3>Second Poem Title</h3>
-                  <p>By Author Name — A brief description of the second poem.</p>
-                  <a class="nav-link" href="poemTwo.html">Read Poem Two</a>
-              </div>
-        
-              <div class="col text-center">
-                  <img src="rectangle.png" width="150px" alt="Image for third poem">
-                  <h3>Third Poem Title</h3>
-                  <p>By Author Name — A brief description of the third poem.</p>
-                  <a class="nav-link" href="poemThree.html">Read Third Poem</a>
-              </div>
+          <div class="col">
+            <h2>Featured Poems</h2>
+          </div>
         </div>
 
-        <div class="row p-5 text-center footer">
-              <div class="col">
-                <h3>Colophon</h3>
-                  <p>Font: Arial and Georgia<br>
-                  Framework: HTML, CSS, and Bootstrap 6.0<br>
-                    Host: GitHub Pages</p>
-              </div>
-        </div>
-     </div>
+        <div class="row p-5">
+          <div class="col text-center">
+            <img src="images/images1.jpeg" alt="Illustrated red wheelbarrow on green grass" class="img-fluid mb-4">
+            <h3>The Red Wheelbarrow</h3>
+            <p class="mb-4">William Carlos Williams - A short poem about a rain-wet red wheelbarrow next to white chickens.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="poemOne.html">Read The Red Wheelbarrow</a>
+          </div>
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+          <div class="col text-center">
+            <img src="images/image.2.jpg" alt="Book cover for Hope is the Thing with Feathers" class="img-fluid mb-4">
+            <h3>Hope is the Thing with Feathers</h3>
+            <p class="mb-4">Emily Dickinson - A short poem comparing hope to a bird that keeps singing.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="poemTwo.html">Read Hope is the Thing with Feathers</a>
+          </div>
+
+          <div class="col text-center">
+            <img src="images/image.3.gif" alt="Four white ducks on a pond" class="img-fluid mb-4">
+            <h3>Four ducks on a pond</h3>
+            <p class="mb-4">William Allingham - A spring pond scene that stays in memory years later.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="poemThree.html">Read Four ducks on a pond</a>
+          </div>
+
+          <div class="col text-center">
+            <img src="images/image.4.jpeg" alt="Book cover for Robert Frost's New Hampshire with leaf illustrations" class="img-fluid mb-4">
+            <h3>Nothing Gold Can Stay</h3>
+            <p class="mb-4">Robert Frost - Eight short lines about how spring's first green doesn't last.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="poemFour.html">Read Nothing Gold Can Stay</a>
+          </div>
+
+          <div class="col text-center">
+            <img src="images/image.5.jpeg" alt="April 1913 cover of Poetry: A Magazine of Verse listing Ezra Pound's In a Station of the Metro" class="img-fluid mb-4">
+            <h3>In a Station of the Metro</h3>
+            <p class="mb-4">Ezra Pound - Two Imagist lines comparing faces in a crowded station to petals on a wet bough.</p>
+            <a class="nav-link active rounded px-3 py-2 d-inline-block" href="poemFive.html">Read In a Station of the Metro</a>
+          </div>
+        </div>
+
+        <div class="footer p-5 text-center mt-5">
+          <p>DIDA 280D Web Collection - Amara B.I Sawadogo</p>
+        </div>
+      </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
